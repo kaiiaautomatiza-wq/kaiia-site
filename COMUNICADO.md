@@ -1,6 +1,6 @@
 # Comunicado — KAI.IA
 
-**KAI.IA** es una iniciativa colombiana enfocada en automatización e inteligencia artificial para ayudar a negocios y equipos a trabajar con más orden, menos tareas repetitivas y mejor uso de su tiempo.
+**KAI.IA** es una iniciativa colombiana en medellín enfocada en automatización e inteligencia artificial para ayudar a negocios y equipos a trabajar con más orden, menos tareas repetitivas y mejor uso de su tiempo.
 
 ## Propósito de este sitio
 
@@ -14,8 +14,6 @@ Este sitio web público tiene como objetivo:
 
 - **Sitio web:** https://kaiiaautomatiza-wq.github.io/kaiia-site/
 - **Formulario oficial:** https://app.dforms.ai/demhcz/f/diagnostico-kaiia
-- **Correo:** kaiiaautomatiza@gmail.com
-- **WhatsApp:** +57 315 308 5465
 - **Instagram:** https://www.instagram.com/kai.ia__
 
 ## Privacidad y seguridad
