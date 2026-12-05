@@ -23,7 +23,6 @@ El diagnóstico se realiza mediante el formulario oficial de KAI.IA:
 ## Contacto oficial
 
 - **Correo:** kaiiaautomatiza@gmail.com
-- **WhatsApp:** +57 315 308 5465
 - **Instagram:** [@kai.ia__](https://www.instagram.com/kai.ia__)
 
 ## Estado del sitio
